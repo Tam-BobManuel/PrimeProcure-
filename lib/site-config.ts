@@ -16,15 +16,15 @@ export const SITE_CONFIG = {
   // Primary: Main brand color
   // Accent: Highlights and CTAs
   // Neutral: Backgrounds and text
-  colors: {
-    primary: "#8B5CF6",    // Vibrant violet (accessible, distinctive)
-    accent: "#F59E0B",     // Amber/warm yellow (high contrast)
-    darkBg: "#111827",     // Near-black blue-gray
-    lightBg: "#1F2937",    // Dark gray-blue
-    border: "#374151",     // Medium gray
-    text: "#F9FAFB",       // Bright white
-    textMuted: "#9CA3AF",  // Light gray
-  },
+ colors: {
+  primary: "#0EA5E9",    // Sky blue (softer than original)
+  accent: "#F97316",     // Warm orange (friendly, inviting)
+  darkBg: "#1C1917",     // Warm dark brown/gray
+  lightBg: "#292524",    // Warm medium gray
+  border: "#44403C",     // Warm border
+  text: "#FAFAF9",       // Warm white
+  textMuted: "#A8A29E",  // Warm gray
+},
 
   // Navigation Links
   navigation: [
