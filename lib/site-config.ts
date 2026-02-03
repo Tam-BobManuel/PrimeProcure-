@@ -24,7 +24,7 @@ export const SITE_CONFIG = {
     border: "#374151",     // Medium gray
     text: "#F9FAFB",       // Bright white
     textMuted: "#9CA3AF",  // Light gray
-  }
+  },
 
   // Navigation Links
   navigation: [
