@@ -17,14 +17,14 @@ export const SITE_CONFIG = {
   // Accent: Highlights and CTAs
   // Neutral: Backgrounds and text
   colors: {
-    primary: "#3B82F6", // Blue
-    accent: "#10B981", // Emerald/Green
-    darkBg: "#0F172A", // Very dark blue
-    lightBg: "#1E293B", // Dark slate
-    border: "#334155", // Muted slate
-    text: "#F1F5F9", // Off-white
-    textMuted: "#94A3B8", // Muted text
-  },
+    primary: "#8B5CF6",    // Vibrant violet (accessible, distinctive)
+    accent: "#F59E0B",     // Amber/warm yellow (high contrast)
+    darkBg: "#111827",     // Near-black blue-gray
+    lightBg: "#1F2937",    // Dark gray-blue
+    border: "#374151",     // Medium gray
+    text: "#F9FAFB",       // Bright white
+    textMuted: "#9CA3AF",  // Light gray
+  }
 
   // Navigation Links
   navigation: [
